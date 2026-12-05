@@ -1,0 +1,218 @@
+<?xml version="1.0" ?>
+<rss version="2.0">
+  <channel>
+    <title>Positive HackerNews</title>
+    <description>The Positive Hacker News RSS Feed</description>
+    <language>en</language>
+    <link>https://garritfra.github.io/positive_hackernews/feed.xml</link>
+    <lastBuildDate>Sat, 05 Dec 2026 22:08:04 -0000</lastBuildDate>
+    <item>
+      <title>Joint statement from Anthropic and OpenAI on recent advances in cryptography</title>
+      <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
+      <description>&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;openai.com&amp;#x2F;index&amp;#x2F;joint-statement-recent-advances-cryptography&amp;#x2F;&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;openai.com&amp;#x2F;index&amp;#x2F;joint-statement-recent-advances-cry...&lt;/a&gt;</description>
+      <guid>50775641</guid>
+      <comments>https://news.ycombinator.com/item?id=50775641</comments>
+      <pubDate>Sat, 05 Dec 2026 17:22:31 -0000</pubDate>
+    </item>
+    <item>
+      <title>RSS Still Works</title>
+      <link>https://toolbox.rss.here.now/</link>
+      <description>No Text</description>
+      <guid>50778105</guid>
+      <comments>https://news.ycombinator.com/item?id=50778105</comments>
+      <pubDate>Sat, 05 Dec 2026 21:37:19 -0000</pubDate>
+    </item>
+    <item>
+      <title>DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166</title>
+      <link>https://dreamstation.systems/personal/dkimdebian.html</link>
+      <description>No Text</description>
+      <guid>50776787</guid>
+      <comments>https://news.ycombinator.com/item?id=50776787</comments>
+      <pubDate>Sat, 05 Dec 2026 19:12:56 -0000</pubDate>
+    </item>
+    <item>
+      <title>Mistral Vibe: The coding agent for chonky codebases</title>
+      <link>https://mistral.ai/products/vibe/</link>
+      <description>No Text</description>
+      <guid>50774578</guid>
+      <comments>https://news.ycombinator.com/item?id=50774578</comments>
+      <pubDate>Sat, 05 Dec 2026 15:38:36 -0000</pubDate>
+    </item>
+    <item>
+      <title>OpenSSH: &quot;switch default key type generated to ECDSA NISTP384&quot;</title>
+      <link>https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8</link>
+      <description>&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;www.undeadly.org&amp;#x2F;cgi?action=article;sid=20261205121940&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;www.undeadly.org&amp;#x2F;cgi?action=article;sid=202612051219...&lt;/a&gt;&lt;p&gt;&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;web.archive.org&amp;#x2F;web&amp;#x2F;20261205154533&amp;#x2F;https:&amp;#x2F;&amp;#x2F;www.undeadly.org&amp;#x2F;cgi?action=article;sid=20261205121940&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;web.archive.org&amp;#x2F;web&amp;#x2F;20261205154533&amp;#x2F;https:&amp;#x2F;&amp;#x2F;www.undea...&lt;/a&gt;</description>
+      <guid>50772977</guid>
+      <comments>https://news.ycombinator.com/item?id=50772977</comments>
+      <pubDate>Sat, 05 Dec 2026 12:51:07 -0000</pubDate>
+    </item>
+    <item>
+      <title>I'm Archiving the GTK Bindings</title>
+      <link>https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601</link>
+      <description>No Text</description>
+      <guid>50777899</guid>
+      <comments>https://news.ycombinator.com/item?id=50777899</comments>
+      <pubDate>Sat, 05 Dec 2026 21:14:57 -0000</pubDate>
+    </item>
+    <item>
+      <title>Yes, P-256 is probably cooked</title>
+      <link>https://www.int08h.com/post/how-cooked-are-your-keys/</link>
+      <description>No Text</description>
+      <guid>50775795</guid>
+      <comments>https://news.ycombinator.com/item?id=50775795</comments>
+      <pubDate>Sat, 05 Dec 2026 17:37:21 -0000</pubDate>
+    </item>
+    <item>
+      <title>Google Play Integrity locks out alternative operating systems</title>
+      <link>https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems</link>
+      <description>No Text</description>
+      <guid>50770970</guid>
+      <comments>https://news.ycombinator.com/item?id=50770970</comments>
+      <pubDate>Sat, 05 Dec 2026 06:44:19 -0000</pubDate>
+    </item>
+    <item>
+      <title>Royal Society Publishing Photography Competition Finalists 2026</title>
+      <link>https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/</link>
+      <description>No Text</description>
+      <guid>50778103</guid>
+      <comments>https://news.ycombinator.com/item?id=50778103</comments>
+      <pubDate>Sat, 05 Dec 2026 21:37:08 -0000</pubDate>
+    </item>
+    <item>
+      <title>OpenBridge, a modern standard for industrial UIs</title>
+      <link>https://www.openbridge.no</link>
+      <description>No Text</description>
+      <guid>50778049</guid>
+      <comments>https://news.ycombinator.com/item?id=50778049</comments>
+      <pubDate>Sat, 05 Dec 2026 21:31:51 -0000</pubDate>
+    </item>
+    <item>
+      <title>The need for at least a third mobile OS option</title>
+      <link>https://blog.ovalerio.net/archives/3359</link>
+      <description>No Text</description>
+      <guid>50776982</guid>
+      <comments>https://news.ycombinator.com/item?id=50776982</comments>
+      <pubDate>Sat, 05 Dec 2026 19:30:07 -0000</pubDate>
+    </item>
+    <item>
+      <title>Why not rewrite ESLint in Rust?</title>
+      <link>https://github.com/eslint/eslint/discussions/21626</link>
+      <description>No Text</description>
+      <guid>50773224</guid>
+      <comments>https://news.ycombinator.com/item?id=50773224</comments>
+      <pubDate>Sat, 05 Dec 2026 13:19:55 -0000</pubDate>
+    </item>
+    <item>
+      <title>Reinforcement Learning from Verifiable Rewards (eBook)</title>
+      <link>https://rlvrbook.com/</link>
+      <description>No Text</description>
+      <guid>50773827</guid>
+      <comments>https://news.ycombinator.com/item?id=50773827</comments>
+      <pubDate>Sat, 05 Dec 2026 14:18:04 -0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters</title>
+      <link>https://d20bench.com</link>
+      <description>No Text</description>
+      <guid>50778122</guid>
+      <comments>https://news.ycombinator.com/item?id=50778122</comments>
+      <pubDate>Sat, 05 Dec 2026 21:38:56 -0000</pubDate>
+    </item>
+    <item>
+      <title>AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment</title>
+      <link>https://journals.sagepub.com/doi/10.1177/10949968261487442</link>
+      <description>No Text</description>
+      <guid>50773867</guid>
+      <comments>https://news.ycombinator.com/item?id=50773867</comments>
+      <pubDate>Sat, 05 Dec 2026 14:23:49 -0000</pubDate>
+    </item>
+    <item>
+      <title>OpenEMR Electronic Health Record Platform Under Siege</title>
+      <link>https://www.vulncheck.com/blog/openemr-under-siege</link>
+      <description>No Text</description>
+      <guid>50772881</guid>
+      <comments>https://news.ycombinator.com/item?id=50772881</comments>
+      <pubDate>Sat, 05 Dec 2026 12:37:21 -0000</pubDate>
+    </item>
+    <item>
+      <title>Just know stuff, or how to achieve success in a machine learning Ph.D (2023)</title>
+      <link>https://kidger.site/thoughts/just-know-stuff/</link>
+      <description>No Text</description>
+      <guid>50773386</guid>
+      <comments>https://news.ycombinator.com/item?id=50773386</comments>
+      <pubDate>Sat, 05 Dec 2026 13:36:57 -0000</pubDate>
+    </item>
+    <item>
+      <title>All-Attention Transformer</title>
+      <link>https://arxiv.org/abs/1907.01470</link>
+      <description>No Text</description>
+      <guid>50777717</guid>
+      <comments>https://news.ycombinator.com/item?id=50777717</comments>
+      <pubDate>Sat, 05 Dec 2026 20:52:00 -0000</pubDate>
+    </item>
+    <item>
+      <title>OpenAI mcpfs: MCP Filesystem Tools</title>
+      <link>https://github.com/openai/mcpfs</link>
+      <description>No Text</description>
+      <guid>50773105</guid>
+      <comments>https://news.ycombinator.com/item?id=50773105</comments>
+      <pubDate>Sat, 05 Dec 2026 13:06:08 -0000</pubDate>
+    </item>
+    <item>
+      <title>13 Years' Data Fuels NASA's Prithvi AI Model</title>
+      <link>https://quantumzeitgeist.com/nasa-prithvi-ai-years-data/</link>
+      <description>No Text</description>
+      <guid>50735798</guid>
+      <comments>https://news.ycombinator.com/item?id=50735798</comments>
+      <pubDate>Wed, 02 Dec 2026 20:40:43 -0000</pubDate>
+    </item>
+    <item>
+      <title>FreeHand</title>
+      <link>https://microsoft.github.io/FreeHand/</link>
+      <description>No Text</description>
+      <guid>50770612</guid>
+      <comments>https://news.ycombinator.com/item?id=50770612</comments>
+      <pubDate>Sat, 05 Dec 2026 05:29:40 -0000</pubDate>
+    </item>
+    <item>
+      <title>A growing number of heists target cargoes of kit for data centres</title>
+      <link>https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme</link>
+      <description>No Text</description>
+      <guid>50773480</guid>
+      <comments>https://news.ycombinator.com/item?id=50773480</comments>
+      <pubDate>Sat, 05 Dec 2026 13:46:02 -0000</pubDate>
+    </item>
+    <item>
+      <title>Continuous reinvention: Volumes that fit</title>
+      <link>https://www.allthingsdistributed.com/2026/12/continuous-reinvention-volumes-that-fit.html</link>
+      <description>No Text</description>
+      <guid>50748389</guid>
+      <comments>https://news.ycombinator.com/item?id=50748389</comments>
+      <pubDate>Thu, 03 Dec 2026 16:35:16 -0000</pubDate>
+    </item>
+    <item>
+      <title>Cryptography rumors are getting more specific</title>
+      <link>https://www.johndcook.com/blog/2026/12/05/dlp-attack/</link>
+      <description>No Text</description>
+      <guid>50777765</guid>
+      <comments>https://news.ycombinator.com/item?id=50777765</comments>
+      <pubDate>Sat, 05 Dec 2026 20:59:58 -0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: Post-quantum secure boot for the ESP32 and Pico 2</title>
+      <link>https://github.com/microtun/microtun-boot</link>
+      <description>No Text</description>
+      <guid>50772972</guid>
+      <comments>https://news.ycombinator.com/item?id=50772972</comments>
+      <pubDate>Sat, 05 Dec 2026 12:50:49 -0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: Scene.p10node – A handbook of camera angles, shots and film technique</title>
+      <link>https://scene.p10node.org/en</link>
+      <description>No Text</description>
+      <guid>50734761</guid>
+      <comments>https://news.ycombinator.com/item?id=50734761</comments>
+      <pubDate>Wed, 02 Dec 2026 19:43:26 -0000</pubDate>
+    </item>
+  </channel>
+</rss>
