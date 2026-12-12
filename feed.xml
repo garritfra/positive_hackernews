@@ -1,0 +1,237 @@
+<?xml version="1.0" ?>
+<rss version="2.0">
+  <channel>
+    <title>Positive HackerNews</title>
+    <description>The Positive Hacker News RSS Feed</description>
+    <language>en</language>
+    <link>https://garritfra.github.io/positive_hackernews/feed.xml</link>
+    <lastBuildDate>Sat, 12 Dec 2026 13:04:57 -0000</lastBuildDate>
+    <item>
+      <title>Search smuggling: AI rigs its research to prove its point</title>
+      <link>https://www.danshapiro.com/blog/2026/12/search-smuggling/</link>
+      <description>No Text</description>
+      <guid>50863065</guid>
+      <comments>https://news.ycombinator.com/item?id=50863065</comments>
+      <pubDate>Sat, 12 Dec 2026 06:09:21 -0000</pubDate>
+    </item>
+    <item>
+      <title>GPT-6.3 Astra</title>
+      <link>https://openai.com/index/introducing-gpt-6-3-astra/</link>
+      <description>&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;x.com&amp;#x2F;ArtificialAnlys&amp;#x2F;status&amp;#x2F;2131467792155312418&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;x.com&amp;#x2F;ArtificialAnlys&amp;#x2F;status&amp;#x2F;2131467792155312418&lt;/a&gt;</description>
+      <guid>50857431</guid>
+      <comments>https://news.ycombinator.com/item?id=50857431</comments>
+      <pubDate>Fri, 11 Dec 2026 18:57:48 -0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: Building a Peer to Peer &quot;Internet&quot;</title>
+      <link>https://github.com/plainprince/pwb</link>
+      <description>No Text</description>
+      <guid>50864434</guid>
+      <comments>https://news.ycombinator.com/item?id=50864434</comments>
+      <pubDate>Sat, 12 Dec 2026 10:35:10 -0000</pubDate>
+    </item>
+    <item>
+      <title>Notes on the TRACE Act</title>
+      <link>https://neilmacintyre.com/posts/trace-act/</link>
+      <description>No Text</description>
+      <guid>50862859</guid>
+      <comments>https://news.ycombinator.com/item?id=50862859</comments>
+      <pubDate>Sat, 12 Dec 2026 05:16:54 -0000</pubDate>
+    </item>
+    <item>
+      <title>Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent</title>
+      <link>https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups</link>
+      <description>No Text</description>
+      <guid>50864336</guid>
+      <comments>https://news.ycombinator.com/item?id=50864336</comments>
+      <pubDate>Sat, 12 Dec 2026 10:14:16 -0000</pubDate>
+    </item>
+    <item>
+      <title>How Diplomats See the World</title>
+      <link>https://asteriskmag.com/issues/15/how-diplomats-see-the-world</link>
+      <description>No Text</description>
+      <guid>50861500</guid>
+      <comments>https://news.ycombinator.com/item?id=50861500</comments>
+      <pubDate>Sat, 12 Dec 2026 01:09:04 -0000</pubDate>
+    </item>
+    <item>
+      <title>Cosmopolitan v5.0</title>
+      <link>https://github.com/jart/cosmopolitan/releases/tag/5.0.0</link>
+      <description>No Text</description>
+      <guid>50860580</guid>
+      <comments>https://news.ycombinator.com/item?id=50860580</comments>
+      <pubDate>Fri, 11 Dec 2026 23:10:41 -0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: I built a retro game console for my kids</title>
+      <link>https://simedw.com/2026/12/10/skiva-retro-console/</link>
+      <description>Hi, built a retro game console where my kids can place NFC tokens onto the console to &amp;quot;login&amp;quot; and pick games. My first time 3D printing, a very cool experience.</description>
+      <guid>50838363</guid>
+      <comments>https://news.ycombinator.com/item?id=50838363</comments>
+      <pubDate>Thu, 10 Dec 2026 14:04:33 -0000</pubDate>
+    </item>
+    <item>
+      <title>LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage</title>
+      <link>https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/</link>
+      <description>No Text</description>
+      <guid>50864368</guid>
+      <comments>https://news.ycombinator.com/item?id=50864368</comments>
+      <pubDate>Sat, 12 Dec 2026 10:20:18 -0000</pubDate>
+    </item>
+    <item>
+      <title>Portable Markdown – A PDF Alternative</title>
+      <link>https://portablemarkdown.com</link>
+      <description>No Text</description>
+      <guid>50859578</guid>
+      <comments>https://news.ycombinator.com/item?id=50859578</comments>
+      <pubDate>Fri, 11 Dec 2026 21:32:56 -0000</pubDate>
+    </item>
+    <item>
+      <title>Detecting unreported random number generation in scientific papers</title>
+      <link>https://moreisdifferent.blog/p/detecting-random-number-generator</link>
+      <description>No Text</description>
+      <guid>50859662</guid>
+      <comments>https://news.ycombinator.com/item?id=50859662</comments>
+      <pubDate>Fri, 11 Dec 2026 21:40:53 -0000</pubDate>
+    </item>
+    <item>
+      <title>I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet</title>
+      <link>https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html</link>
+      <description>No Text</description>
+      <guid>50825488</guid>
+      <comments>https://news.ycombinator.com/item?id=50825488</comments>
+      <pubDate>Wed, 09 Dec 2026 17:17:53 -0000</pubDate>
+    </item>
+    <item>
+      <title>Managing Ubuntu Desktops &quot;As Code&quot;</title>
+      <link>https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html</link>
+      <description>No Text</description>
+      <guid>50829379</guid>
+      <comments>https://news.ycombinator.com/item?id=50829379</comments>
+      <pubDate>Wed, 09 Dec 2026 21:45:48 -0000</pubDate>
+    </item>
+    <item>
+      <title>Jank is being renamed to ClojureNative</title>
+      <link>https://jank-lang.org/blog/2026-12-11-clojurenative/</link>
+      <description>No Text</description>
+      <guid>50857365</guid>
+      <comments>https://news.ycombinator.com/item?id=50857365</comments>
+      <pubDate>Fri, 11 Dec 2026 18:53:40 -0000</pubDate>
+    </item>
+    <item>
+      <title>What's new in TensorFlow 2.22</title>
+      <link>https://developers.googleblog.com/whats-new-in-tensorflow-222/</link>
+      <description>No Text</description>
+      <guid>50860741</guid>
+      <comments>https://news.ycombinator.com/item?id=50860741</comments>
+      <pubDate>Fri, 11 Dec 2026 23:26:07 -0000</pubDate>
+    </item>
+    <item>
+      <title>The Swamp of Brilliant Ideas</title>
+      <link>https://ssg.dev/the-swamp-of-brilliant-ideas/</link>
+      <description>No Text</description>
+      <guid>50838312</guid>
+      <comments>https://news.ycombinator.com/item?id=50838312</comments>
+      <pubDate>Thu, 10 Dec 2026 14:00:07 -0000</pubDate>
+    </item>
+    <item>
+      <title>Ask HN: Technical books for learning AI?</title>
+      <link>https://news.ycombinator.com/item?id=50854831</link>
+      <description>Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect!</description>
+      <guid>50854831</guid>
+      <comments>https://news.ycombinator.com/item?id=50854831</comments>
+      <pubDate>Fri, 11 Dec 2026 15:57:15 -0000</pubDate>
+    </item>
+    <item>
+      <title>A Statement from Cryptography Researchers</title>
+      <link>https://cryptography-letter.ai</link>
+      <description>No Text</description>
+      <guid>50852427</guid>
+      <comments>https://news.ycombinator.com/item?id=50852427</comments>
+      <pubDate>Fri, 11 Dec 2026 13:13:34 -0000</pubDate>
+    </item>
+    <item>
+      <title>My bike was stolen. I tracked it down and got it back</title>
+      <link>https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back</link>
+      <description>No Text</description>
+      <guid>50788801</guid>
+      <comments>https://news.ycombinator.com/item?id=50788801</comments>
+      <pubDate>Sun, 06 Dec 2026 22:56:38 -0000</pubDate>
+    </item>
+    <item>
+      <title>A kind thing more people should do</title>
+      <link>https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/</link>
+      <description>No Text</description>
+      <guid>50859459</guid>
+      <comments>https://news.ycombinator.com/item?id=50859459</comments>
+      <pubDate>Fri, 11 Dec 2026 21:23:24 -0000</pubDate>
+    </item>
+    <item>
+      <title>A brief story about file formats and shipping containers</title>
+      <link>https://www.amplifypartners.com/blog-posts/a-brief-story-about-file-formats-and-shipping-containers</link>
+      <description>No Text</description>
+      <guid>50811287</guid>
+      <comments>https://news.ycombinator.com/item?id=50811287</comments>
+      <pubDate>Tue, 08 Dec 2026 17:23:30 -0000</pubDate>
+    </item>
+    <item>
+      <title>Radius</title>
+      <link>https://earendil.com/posts/radius/</link>
+      <description>No Text</description>
+      <guid>50853931</guid>
+      <comments>https://news.ycombinator.com/item?id=50853931</comments>
+      <pubDate>Fri, 11 Dec 2026 14:57:28 -0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: AI Era: an open timeline of artificial intelligence since 1700</title>
+      <link>https://eraofai.org/</link>
+      <description>No Text</description>
+      <guid>50861666</guid>
+      <comments>https://news.ycombinator.com/item?id=50861666</comments>
+      <pubDate>Sat, 12 Dec 2026 01:34:36 -0000</pubDate>
+    </item>
+    <item>
+      <title>GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task</title>
+      <link>https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence</link>
+      <description>No Text</description>
+      <guid>50859326</guid>
+      <comments>https://news.ycombinator.com/item?id=50859326</comments>
+      <pubDate>Fri, 11 Dec 2026 21:12:51 -0000</pubDate>
+    </item>
+    <item>
+      <title>The Ardent Titan, part 1</title>
+      <link>https://blogs.mathworks.com/cleve/2013/11/25/the-ardent-titan-part-1/</link>
+      <description>No Text</description>
+      <guid>50786618</guid>
+      <comments>https://news.ycombinator.com/item?id=50786618</comments>
+      <pubDate>Sun, 06 Dec 2026 19:08:46 -0000</pubDate>
+    </item>
+    <item>
+      <title>Lean is cool, but have you heard of Dafny?</title>
+      <link>https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny</link>
+      <description>No Text</description>
+      <guid>50856392</guid>
+      <comments>https://news.ycombinator.com/item?id=50856392</comments>
+      <pubDate>Fri, 11 Dec 2026 17:42:32 -0000</pubDate>
+    </item>
+    <item>
+      <title>Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning</title>
+      <link>https://arxiv.org/abs/2509.24372</link>
+      <description>No Text</description>
+      <guid>50855968</guid>
+      <comments>https://news.ycombinator.com/item?id=50855968</comments>
+      <pubDate>Fri, 11 Dec 2026 17:12:56 -0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)</title>
+      <link>https://rdui.app</link>
+      <description>I had this playful dream of making a UI toolkit that uses reaction-diffusion as its building blocks. I imagined organic window-blobs that press into each other and stick together like soap bubbles, and solitons emitted when you click things, scurrying around and triggering things to happen. Fluid sims and all kinds of solitons, waves and ripples are normal fixtures in the reaction-diffusion world. It&amp;#x27;s not a heaps serious idea, but I think it could be really fun!&lt;p&gt;I&amp;#x27;ve contributed to GollyGang&amp;#x2F;Ready, a VTK&amp;#x2F;OpenCL app that runs RD simulations from .vti scene files. With Claude Code, I turned a lot of my Ready scenes into a web app, so now we can play with RD on any desktop (best with a GPU) or a newish phone. It is still licensed with GPL3, same as Ready.&lt;p&gt;The source is here: &lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;github.com&amp;#x2F;danwills&amp;#x2F;rdui&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;github.com&amp;#x2F;danwills&amp;#x2F;rdui&lt;/a&gt;&lt;p&gt;And there&amp;#x27;s a landing-page with clips here: &lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;danwills.github.io&amp;#x2F;rdui&amp;#x2F;&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;danwills.github.io&amp;#x2F;rdui&amp;#x2F;&lt;/a&gt;&lt;p&gt;The magnifying-glass in the &amp;#x27;Rules&amp;#x27; menu finds anything by name.. some of the interesting experiments are:&lt;p&gt;- Saturable Schrödinger: Has some lovely oscillating solitons. The Stamp tool has a soliton maker for this rule, so you can place them and collide them.. for example in &amp;quot;Schrödinger soliton collisions&amp;quot; - super fun, and it genuinely improved my intuition about how waves can behave like particles when trapped in a soliton!&lt;p&gt;- Sand: the series ended with some (IMO) very beautiful results.&lt;p&gt;- U cavity 6 (empties its cavity sooner): run at 512px or bigger, it reliably keeps cycling through its planned events!&lt;p&gt;WebGPU should work by default in Chrome and Edge on Windows, Mac and Android. Firefox works but is slower, and Safari should work from iOS&amp;#x2F;macOS 26. Chrome on Linux needs flags, so here&amp;#x27;s a command that opens it in its own profile:&lt;p&gt;&lt;pre&gt;&lt;code&gt;  google-chrome-stable --user-data-dir=$HOME&amp;#x2F;.config&amp;#x2F;chrome-webgpu --enable-unsafe-webgpu --use-angle=vulkan --enable-features=Vulkan,VulkanFromANGLE,DefaultANGLEVulkan --new-window &amp;quot;https:&amp;#x2F;&amp;#x2F;rdui.app&amp;quot;
+
+&lt;/code&gt;&lt;/pre&gt;
+I&amp;#x27;d love to hear any thoughts or ideas! And I&amp;#x27;d also love to collaborate with anyone who&amp;#x27;s interested! (email in my profile)</description>
+      <guid>50862399</guid>
+      <comments>https://news.ycombinator.com/item?id=50862399</comments>
+      <pubDate>Sat, 12 Dec 2026 03:38:42 -0000</pubDate>
+    </item>
+  </channel>
+</rss>
