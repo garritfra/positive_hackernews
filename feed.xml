@@ -1,0 +1,228 @@
+<?xml version="1.0" ?>
+<rss version="2.0">
+  <channel>
+    <title>Positive HackerNews</title>
+    <description>The Positive Hacker News RSS Feed</description>
+    <language>en</language>
+    <link>https://garritfra.github.io/positive_hackernews/feed.xml</link>
+    <lastBuildDate>Sat, 26 Dec 2026 09:19:42 -0000</lastBuildDate>
+    <item>
+      <title>Freenet 1.0</title>
+      <link>https://freenet.org/about/news/freenet-1-0/</link>
+      <description>No Text</description>
+      <guid>51052051</guid>
+      <comments>https://news.ycombinator.com/item?id=51052051</comments>
+      <pubDate>Fri, 25 Dec 2026 18:01:56 -0000</pubDate>
+    </item>
+    <item>
+      <title>Ask HN: What fiction books have you been reading in 2026?</title>
+      <link>https://news.ycombinator.com/item?id=51053147</link>
+      <description>Other book threads lean heavily, almost exclusively, towards non-fiction. However I&amp;#x27;m interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you read this year?&lt;p&gt;As for myself, I&amp;#x27;ve finally read A Tale of Two Cities, by Charles Dickens.&lt;p&gt;The Power of the Dog, followed by The Cartel and finally The Border, which all three of them constitute The Cartel series by Don Winslow. It&amp;#x27;s the first thriller&amp;#x2F;crime series I&amp;#x27;ve read in a long time and it made me want to read more of this sort of stories.&lt;p&gt;I attempted James Joyce&amp;#x27;s Ulysses for the third time and at this point I&amp;#x27;m ready to accept that it&amp;#x27;s not for me.&lt;p&gt;The last book I&amp;#x27;ve read this year that I&amp;#x27;d recommend is The Red and the Black by Stendhal. I picked it up somewhat randomly at the bookstore and enjoyed it more than I thought I would.</description>
+      <guid>51053147</guid>
+      <comments>https://news.ycombinator.com/item?id=51053147</comments>
+      <pubDate>Fri, 25 Dec 2026 19:53:20 -0000</pubDate>
+    </item>
+    <item>
+      <title>Happy Eyeballs v3 in Firefox</title>
+      <link>https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00</link>
+      <description>No Text</description>
+      <guid>51058181</guid>
+      <comments>https://news.ycombinator.com/item?id=51058181</comments>
+      <pubDate>Sat, 26 Dec 2026 06:49:32 -0000</pubDate>
+    </item>
+    <item>
+      <title>Bookworm is a 3D PDF reader</title>
+      <link>https://github.com/resarytrew/bookworm</link>
+      <description>No Text</description>
+      <guid>51058093</guid>
+      <comments>https://news.ycombinator.com/item?id=51058093</comments>
+      <pubDate>Sat, 26 Dec 2026 06:32:15 -0000</pubDate>
+    </item>
+    <item>
+      <title>Thin NbP wires outperform copper in computer chips</title>
+      <link>https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/</link>
+      <description>No Text</description>
+      <guid>51055742</guid>
+      <comments>https://news.ycombinator.com/item?id=51055742</comments>
+      <pubDate>Sat, 26 Dec 2026 00:39:14 -0000</pubDate>
+    </item>
+    <item>
+      <title>Inference Cooperative</title>
+      <link>https://docs.inference.coop/</link>
+      <description>No Text</description>
+      <guid>51050669</guid>
+      <comments>https://news.ycombinator.com/item?id=51050669</comments>
+      <pubDate>Fri, 25 Dec 2026 15:49:54 -0000</pubDate>
+    </item>
+    <item>
+      <title>Astronauts conduct Christmas Eve spacewalk to repair ISS</title>
+      <link>https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/</link>
+      <description>&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;www.space.com&amp;#x2F;space-exploration&amp;#x2F;international-space-station&amp;#x2F;astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;www.space.com&amp;#x2F;space-exploration&amp;#x2F;international-space-...&lt;/a&gt;</description>
+      <guid>51052363</guid>
+      <comments>https://news.ycombinator.com/item?id=51052363</comments>
+      <pubDate>Fri, 25 Dec 2026 18:32:19 -0000</pubDate>
+    </item>
+    <item>
+      <title>In-browser STM32 bare metal Arduino-like IDE</title>
+      <link>https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/</link>
+      <description>No Text</description>
+      <guid>51056331</guid>
+      <comments>https://news.ycombinator.com/item?id=51056331</comments>
+      <pubDate>Sat, 26 Dec 2026 01:53:14 -0000</pubDate>
+    </item>
+    <item>
+      <title>A proposal for a new KDE design system</title>
+      <link>https://thelibre.news/a-proposal-for-a-new-kde-styling-system/</link>
+      <description>No Text</description>
+      <guid>51046184</guid>
+      <comments>https://news.ycombinator.com/item?id=51046184</comments>
+      <pubDate>Fri, 25 Dec 2026 04:38:21 -0000</pubDate>
+    </item>
+    <item>
+      <title>The Grug Brained Developer (2022)</title>
+      <link>https://grugbrain.dev/</link>
+      <description>No Text</description>
+      <guid>51049398</guid>
+      <comments>https://news.ycombinator.com/item?id=51049398</comments>
+      <pubDate>Fri, 25 Dec 2026 13:35:44 -0000</pubDate>
+    </item>
+    <item>
+      <title>I Built a Ruby Compiler</title>
+      <link>https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/</link>
+      <description>No Text</description>
+      <guid>51053272</guid>
+      <comments>https://news.ycombinator.com/item?id=51053272</comments>
+      <pubDate>Fri, 25 Dec 2026 20:05:39 -0000</pubDate>
+    </item>
+    <item>
+      <title>Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows</title>
+      <link>https://github.com/daedlock/hyperbox</link>
+      <description>No Text</description>
+      <guid>51053511</guid>
+      <comments>https://news.ycombinator.com/item?id=51053511</comments>
+      <pubDate>Fri, 25 Dec 2026 20:26:59 -0000</pubDate>
+    </item>
+    <item>
+      <title>150 Years of the Telephone</title>
+      <link>https://spectrum.ieee.org/ieee-150-years-telephone</link>
+      <description>No Text</description>
+      <guid>51054657</guid>
+      <comments>https://news.ycombinator.com/item?id=51054657</comments>
+      <pubDate>Fri, 25 Dec 2026 22:34:07 -0000</pubDate>
+    </item>
+    <item>
+      <title>SonicBoom-v0.2.0, Vulkan and compacted SBoM</title>
+      <link>https://hardenedvault.com/articles/sonicboom-v0-2-0</link>
+      <description>No Text</description>
+      <guid>51058253</guid>
+      <comments>https://news.ycombinator.com/item?id=51058253</comments>
+      <pubDate>Sat, 26 Dec 2026 07:02:46 -0000</pubDate>
+    </item>
+    <item>
+      <title>World's largest telescope dome perform its first half-turn</title>
+      <link>https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912</link>
+      <description>No Text</description>
+      <guid>51051998</guid>
+      <comments>https://news.ycombinator.com/item?id=51051998</comments>
+      <pubDate>Fri, 25 Dec 2026 17:57:49 -0000</pubDate>
+    </item>
+    <item>
+      <title>C-Portify: USB-B to USB-C conversion kit</title>
+      <link>https://github.com/1c3d1v3r/C-Portify</link>
+      <description>No Text</description>
+      <guid>51047663</guid>
+      <comments>https://news.ycombinator.com/item?id=51047663</comments>
+      <pubDate>Fri, 25 Dec 2026 09:12:35 -0000</pubDate>
+    </item>
+    <item>
+      <title>Leonard Bernstein – What is a Melody? [video]</title>
+      <link>https://www.youtube.com/watch?v=rytQgMhjh5I</link>
+      <description>No Text</description>
+      <guid>51051835</guid>
+      <comments>https://news.ycombinator.com/item?id=51051835</comments>
+      <pubDate>Fri, 25 Dec 2026 17:44:51 -0000</pubDate>
+    </item>
+    <item>
+      <title>Post-Millennium Problem 1</title>
+      <link>https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/</link>
+      <description>No Text</description>
+      <guid>51049767</guid>
+      <comments>https://news.ycombinator.com/item?id=51049767</comments>
+      <pubDate>Fri, 25 Dec 2026 14:11:51 -0000</pubDate>
+    </item>
+    <item>
+      <title>Challenging projects every programmer should try (2019)</title>
+      <link>https://austinhenley.com/blog/challengingprojects.html</link>
+      <description>No Text</description>
+      <guid>51052301</guid>
+      <comments>https://news.ycombinator.com/item?id=51052301</comments>
+      <pubDate>Fri, 25 Dec 2026 18:26:27 -0000</pubDate>
+    </item>
+    <item>
+      <title>Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?</title>
+      <link>https://news.ycombinator.com/item?id=51050528</link>
+      <description>Just read through Anthropic’s privacy policy&lt;p&gt;&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;www.anthropic.com&amp;#x2F;legal&amp;#x2F;privacy&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;www.anthropic.com&amp;#x2F;legal&amp;#x2F;privacy&lt;/a&gt;&lt;p&gt;Section 10 says about my inputs and outputs:
+To improve the Services and conduct research (excluding model training)&lt;p&gt;Section 2 says:
+...to train and improve Anthropic AI models, unless you opt out through your account settings.&lt;p&gt;Q: If I opt out, can they still use my traces to build RL environments to solve problems that are &amp;quot;alike&amp;quot; to mine?&lt;p&gt;That would explain these subsidized $20&amp;#x2F;$200 subscriptions.</description>
+      <guid>51050528</guid>
+      <comments>https://news.ycombinator.com/item?id=51050528</comments>
+      <pubDate>Fri, 25 Dec 2026 15:34:21 -0000</pubDate>
+    </item>
+    <item>
+      <title>The Teletext Museum</title>
+      <link>https://teletext.mb21.co.uk/</link>
+      <description>No Text</description>
+      <guid>51048642</guid>
+      <comments>https://news.ycombinator.com/item?id=51048642</comments>
+      <pubDate>Fri, 25 Dec 2026 12:03:11 -0000</pubDate>
+    </item>
+    <item>
+      <title>Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails</title>
+      <link>https://twitter.com/_sholtodouglas/status/2136543791209455758</link>
+      <description>No Text</description>
+      <guid>51053188</guid>
+      <comments>https://news.ycombinator.com/item?id=51053188</comments>
+      <pubDate>Fri, 25 Dec 2026 19:58:31 -0000</pubDate>
+    </item>
+    <item>
+      <title>Open-source AI backers are organizing for a Washington fight</title>
+      <link>https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight</link>
+      <description>No Text</description>
+      <guid>51027595</guid>
+      <comments>https://news.ycombinator.com/item?id=51027595</comments>
+      <pubDate>Wed, 23 Dec 2026 19:17:45 -0000</pubDate>
+    </item>
+    <item>
+      <title>Found a backdoor on my NixOS laptop</title>
+      <link>https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793</link>
+      <description>No Text</description>
+      <guid>51050196</guid>
+      <comments>https://news.ycombinator.com/item?id=51050196</comments>
+      <pubDate>Fri, 25 Dec 2026 14:59:10 -0000</pubDate>
+    </item>
+    <item>
+      <title>Shellvetica</title>
+      <link>https://eieio.games/shellvetica/</link>
+      <description>No Text</description>
+      <guid>51025885</guid>
+      <comments>https://news.ycombinator.com/item?id=51025885</comments>
+      <pubDate>Wed, 23 Dec 2026 17:13:48 -0000</pubDate>
+    </item>
+    <item>
+      <title>How Google builds a data center supply chain AI platform with ADK and MCP</title>
+      <link>https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/</link>
+      <description>No Text</description>
+      <guid>51051727</guid>
+      <comments>https://news.ycombinator.com/item?id=51051727</comments>
+      <pubDate>Fri, 25 Dec 2026 17:35:19 -0000</pubDate>
+    </item>
+    <item>
+      <title>A V.92 software modem that connects to real modems, plus the BBS</title>
+      <link>https://github.com/D-Modem</link>
+      <description>No Text</description>
+      <guid>51048204</guid>
+      <comments>https://news.ycombinator.com/item?id=51048204</comments>
+      <pubDate>Fri, 25 Dec 2026 10:52:14 -0000</pubDate>
+    </item>
+  </channel>
+</rss>
