@@ -1,0 +1,218 @@
+<?xml version="1.0" ?>
+<rss version="2.0">
+  <channel>
+    <title>Positive HackerNews</title>
+    <description>The Positive Hacker News RSS Feed</description>
+    <language>en</language>
+    <link>https://garritfra.github.io/positive_hackernews/feed.xml</link>
+    <lastBuildDate>Sat, 02 Jan 2027 09:48:15 -0000</lastBuildDate>
+    <item>
+      <title>StarCraft Ghost Full Game Restored (Mostly)</title>
+      <link>https://ghost.hack.build</link>
+      <description>No Text</description>
+      <guid>51156201</guid>
+      <comments>https://news.ycombinator.com/item?id=51156201</comments>
+      <pubDate>Sat, 02 Jan 2027 04:13:42 -0000</pubDate>
+    </item>
+    <item>
+      <title>Ask HN: What tools are you using to avoid AI lock in?</title>
+      <link>https://news.ycombinator.com/item?id=51147014</link>
+      <description>If 2026 has taught us anything, it&amp;#x27;s that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic&amp;#x27;s recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster.&lt;p&gt;Furthermore, there is also a tremendous amount of volatility in the market. More capable models are being introduced every few weeks, there&amp;#x27;s talk of banning open weight models and then there&amp;#x27;s the omnipresent specter of a mass wave of bankruptcies if and when the bubble pops.&lt;p&gt;With all of that in mind, what tools and models are you using to avoid vendor lock in?</description>
+      <guid>51147014</guid>
+      <comments>https://news.ycombinator.com/item?id=51147014</comments>
+      <pubDate>Fri, 01 Jan 2027 14:12:19 -0000</pubDate>
+    </item>
+    <item>
+      <title>3D printing: How we print our own server parts</title>
+      <link>https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/</link>
+      <description>No Text</description>
+      <guid>51122560</guid>
+      <comments>https://news.ycombinator.com/item?id=51122560</comments>
+      <pubDate>Wed, 30 Dec 2026 18:55:50 -0000</pubDate>
+    </item>
+    <item>
+      <title>Maple Mono 8: open-source rounded monospace font with variable weight</title>
+      <link>https://font.subf.dev/?v=8</link>
+      <description>No Text</description>
+      <guid>51157653</guid>
+      <comments>https://news.ycombinator.com/item?id=51157653</comments>
+      <pubDate>Sat, 02 Jan 2027 08:15:53 -0000</pubDate>
+    </item>
+    <item>
+      <title>2026 in LLMs: The year of tools in a loop</title>
+      <link>https://simonwillison.net/2027/Jan/1/2026-in-llms/</link>
+      <description>No Text</description>
+      <guid>51154827</guid>
+      <comments>https://news.ycombinator.com/item?id=51154827</comments>
+      <pubDate>Sat, 02 Jan 2027 01:14:47 -0000</pubDate>
+    </item>
+    <item>
+      <title>How many hours does it take to make a friend?</title>
+      <link>https://journals.sagepub.com/doi/epub/10.1177/0265407518761225</link>
+      <description>No Text</description>
+      <guid>51130398</guid>
+      <comments>https://news.ycombinator.com/item?id=51130398</comments>
+      <pubDate>Thu, 31 Dec 2026 09:24:37 -0000</pubDate>
+    </item>
+    <item>
+      <title>TRELLIS.3</title>
+      <link>https://microsoft.github.io/TRELLIS.3/</link>
+      <description>No Text</description>
+      <guid>51148915</guid>
+      <comments>https://news.ycombinator.com/item?id=51148915</comments>
+      <pubDate>Fri, 01 Jan 2027 17:06:58 -0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer</title>
+      <link>https://ooopsie.dev/</link>
+      <description>A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my &amp;quot;retirement plan&amp;quot; except I was able to do it before I retired...&lt;p&gt;AI Disclaimer: site was written with heavy AI assistance (&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;xania.org&amp;#x2F;202701&amp;#x2F;introducing-ooopsie&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;xania.org&amp;#x2F;202701&amp;#x2F;introducing-ooopsie&lt;/a&gt; has more details)</description>
+      <guid>51146566</guid>
+      <comments>https://news.ycombinator.com/item?id=51146566</comments>
+      <pubDate>Fri, 01 Jan 2027 13:29:19 -0000</pubDate>
+    </item>
+    <item>
+      <title>Vim flaw allows Linux, macOS command execution when opening files</title>
+      <link>https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh</link>
+      <description>&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;www.bleepingcomputer.com&amp;#x2F;news&amp;#x2F;security&amp;#x2F;vim-flaw-lets-a-crafted-text-file-run-commands-when-opened&amp;#x2F;&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;www.bleepingcomputer.com&amp;#x2F;news&amp;#x2F;security&amp;#x2F;vim-flaw-lets...&lt;/a&gt;</description>
+      <guid>51092557</guid>
+      <comments>https://news.ycombinator.com/item?id=51092557</comments>
+      <pubDate>Mon, 28 Dec 2026 19:09:21 -0000</pubDate>
+    </item>
+    <item>
+      <title>What if the bottleneck is software demand, not supply?</title>
+      <link>https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/</link>
+      <description>No Text</description>
+      <guid>51147917</guid>
+      <comments>https://news.ycombinator.com/item?id=51147917</comments>
+      <pubDate>Fri, 01 Jan 2027 15:43:02 -0000</pubDate>
+    </item>
+    <item>
+      <title>The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader</title>
+      <link>https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/</link>
+      <description>No Text</description>
+      <guid>51151577</guid>
+      <comments>https://news.ycombinator.com/item?id=51151577</comments>
+      <pubDate>Fri, 01 Jan 2027 20:14:16 -0000</pubDate>
+    </item>
+    <item>
+      <title>Turn your Mermaid architecture into claymotion</title>
+      <link>https://suvirbhargav.github.io/claymaid/</link>
+      <description>No Text</description>
+      <guid>51130128</guid>
+      <comments>https://news.ycombinator.com/item?id=51130128</comments>
+      <pubDate>Thu, 31 Dec 2026 08:43:21 -0000</pubDate>
+    </item>
+    <item>
+      <title>Detecting speech without AI in just 18 KiB of C</title>
+      <link>https://arxiv.org/abs/2612.49265</link>
+      <description>No Text</description>
+      <guid>51152038</guid>
+      <comments>https://news.ycombinator.com/item?id=51152038</comments>
+      <pubDate>Fri, 01 Jan 2027 20:54:03 -0000</pubDate>
+    </item>
+    <item>
+      <title>Ask HN: What hidden gems did you ship in 2026?</title>
+      <link>https://news.ycombinator.com/item?id=51144935</link>
+      <description>Some projects get more attention than others. In 2026 I found it harder than previous years to generate interest in stuff I shipped.&lt;p&gt;That&amp;#x27;s unsurprising given the circumstances and totally fine, of course. But it does make me wonder what treasures I might have missed from everyone else in the last 12 months.&lt;p&gt;So this thread is for people to shout about any lesser-known projects that sunk off &amp;#x2F;newest without troubling the front page. Show me your hidden gems!</description>
+      <guid>51144935</guid>
+      <comments>https://news.ycombinator.com/item?id=51144935</comments>
+      <pubDate>Fri, 01 Jan 2027 10:08:26 -0000</pubDate>
+    </item>
+    <item>
+      <title>River-1-Base: 2.66T-parameter open-weight model</title>
+      <link>https://river.ai/river-1-base</link>
+      <description>&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;x.com&amp;#x2F;river_ai_inc&amp;#x2F;status&amp;#x2F;2138699338805301254&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;x.com&amp;#x2F;river_ai_inc&amp;#x2F;status&amp;#x2F;2138699338805301254&lt;/a&gt;</description>
+      <guid>51136885</guid>
+      <comments>https://news.ycombinator.com/item?id=51136885</comments>
+      <pubDate>Thu, 31 Dec 2026 18:35:42 -0000</pubDate>
+    </item>
+    <item>
+      <title>The frustrations of Show HN in the AI age</title>
+      <link>https://timjansen.id/p/feed/post/21</link>
+      <description>No Text</description>
+      <guid>51147905</guid>
+      <comments>https://news.ycombinator.com/item?id=51147905</comments>
+      <pubDate>Fri, 01 Jan 2027 15:42:20 -0000</pubDate>
+    </item>
+    <item>
+      <title>Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work</title>
+      <link>https://spacexsi.com/legal/terms-of-service</link>
+      <description>No Text</description>
+      <guid>51152617</guid>
+      <comments>https://news.ycombinator.com/item?id=51152617</comments>
+      <pubDate>Fri, 01 Jan 2027 21:44:14 -0000</pubDate>
+    </item>
+    <item>
+      <title>Is there anything left in the dream of cold fusion?</title>
+      <link>https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/</link>
+      <description>No Text</description>
+      <guid>51153027</guid>
+      <comments>https://news.ycombinator.com/item?id=51153027</comments>
+      <pubDate>Fri, 01 Jan 2027 22:25:11 -0000</pubDate>
+    </item>
+    <item>
+      <title>174 new Polymarket accounts bet 18.6x normal before the Iran strike</title>
+      <link>https://www.petervijeh.com/projects/iran-strike</link>
+      <description>No Text</description>
+      <guid>51155182</guid>
+      <comments>https://news.ycombinator.com/item?id=51155182</comments>
+      <pubDate>Sat, 02 Jan 2027 01:59:26 -0000</pubDate>
+    </item>
+    <item>
+      <title>Ask HN: Print magazines worth supporting?</title>
+      <link>https://news.ycombinator.com/item?id=51149801</link>
+      <description>In an effort to reduce screen time, I’d like to subscribe to some print magazines. It seems print magazines these days are mostly advertising. Would love any recommendations for monthly or quarterly subscriptions you all find interesting.</description>
+      <guid>51149801</guid>
+      <comments>https://news.ycombinator.com/item?id=51149801</comments>
+      <pubDate>Fri, 01 Jan 2027 18:06:48 -0000</pubDate>
+    </item>
+    <item>
+      <title>Tell HN: Travis CI shutting down by July 2027</title>
+      <link>https://news.ycombinator.com/item?id=51150413</link>
+      <description>I&amp;#x27;ve been using Travis CI for a while now. Yesterday I got this notification:&lt;p&gt;Dear Customer,&lt;p&gt;First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI&amp;#x2F;CD solutions.&lt;p&gt;The competitive landscape has changed significantly, and we have made the difficult decision to discontinue the Travis CI online CI&amp;#x2F;CD platform.&lt;p&gt;The Travis CI online platform will no longer be available after June 30, 2027. Your service continues as normal until then.</description>
+      <guid>51150413</guid>
+      <comments>https://news.ycombinator.com/item?id=51150413</comments>
+      <pubDate>Fri, 01 Jan 2027 18:48:35 -0000</pubDate>
+    </item>
+    <item>
+      <title>Newer Claude seems more willing to implement user tracking</title>
+      <link>https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking</link>
+      <description>No Text</description>
+      <guid>51148557</guid>
+      <comments>https://news.ycombinator.com/item?id=51148557</comments>
+      <pubDate>Fri, 01 Jan 2027 16:38:30 -0000</pubDate>
+    </item>
+    <item>
+      <title>Outperforming Rust's HashMap with 300 Lines of C</title>
+      <link>https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/</link>
+      <description>No Text</description>
+      <guid>51153896</guid>
+      <comments>https://news.ycombinator.com/item?id=51153896</comments>
+      <pubDate>Fri, 01 Jan 2027 23:40:58 -0000</pubDate>
+    </item>
+    <item>
+      <title>The Kernel is Optional: Running wi-fi drivers in userspace [video]</title>
+      <link>https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace</link>
+      <description>No Text</description>
+      <guid>51148809</guid>
+      <comments>https://news.ycombinator.com/item?id=51148809</comments>
+      <pubDate>Fri, 01 Jan 2027 16:58:18 -0000</pubDate>
+    </item>
+    <item>
+      <title>Weirdstuff Warehouse Reopens</title>
+      <link>https://weirdstuff.com/</link>
+      <description>No Text</description>
+      <guid>51152947</guid>
+      <comments>https://news.ycombinator.com/item?id=51152947</comments>
+      <pubDate>Fri, 01 Jan 2027 22:17:40 -0000</pubDate>
+    </item>
+    <item>
+      <title>A toy phone sold on Amazon had a hidden program in it to check in and send texts</title>
+      <link>https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home</link>
+      <description>No Text</description>
+      <guid>51144190</guid>
+      <comments>https://news.ycombinator.com/item?id=51144190</comments>
+      <pubDate>Fri, 01 Jan 2027 08:13:18 -0000</pubDate>
+    </item>
+  </channel>
+</rss>
